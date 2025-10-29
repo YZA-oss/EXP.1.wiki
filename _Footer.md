@@ -1,1 +1,0 @@
-<img width="190" height="90" src="https://www.adex.com.br/site/wp-content/uploads/2022/06/logo.png" class="attachment-full size-full" alt="Adex Tintas Industriais" style="width:100%;height:47.37%;max-width:190px">								</a>
